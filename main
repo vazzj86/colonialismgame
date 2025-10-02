@@ -1,0 +1,81 @@
+<div id="game-container">
+    <div id="grand-entrance" class="room-view active">
+        <div id="area-door" class="clickable-area" data-action="inspect-door"></div>
+        <div id="area-entrance-chest" class="clickable-area" data-action="inspect-chest"></div>
+    </div>
+    <div id="scholars-desk" class="room-view">
+        <div id="area-desk-scroll" class="clickable-area" data-action="inspect-scroll"></div>
+    </div>
+    <div id="archive-wall" class="room-view">
+        <div id="area-globe" class="clickable-area" data-action="inspect-globe"></div>
+    </div>
+    <div id="observatory-nook" class="room-view">
+        <div id="area-cabinet" class="clickable-area" data-action="inspect-cabinet"></div>
+    </div>
+
+    <div id="nav-left" class="nav-arrow">‹</div>
+    <div id="nav-right" class="nav-arrow">›</div>
+    <div id="inventory">
+        <div id="inv-clue1" class="inv-item">Clue 1: ?</div>
+        <div id="inv-clue2" class="inv-item">Clue 2: ?</div>
+        <div id="inv-clue3" class="inv-item">Clue 3: ?</div>
+        <div id="inv-key" class="inv-item">Key: ✕</div>
+    </div>
+    
+    <div id="puzzle-scroll-overlay" class="puzzle-overlay">
+        <div class="puzzle-content">
+            <span class="puzzle-close">&times;</span>
+            <div id="cipher-text-display"></div>
+            <div id="vocab-word-pool"></div>
+        </div>
+    </div>
+
+    <div id="puzzle-globe-overlay" class="puzzle-overlay">
+        <div class="puzzle-content">
+            <span class="puzzle-close">&times;</span>
+            <p id="rhetoric-passage"></p>
+            <div id="globe-hotspots-container"></div>
+        </div>
+    </div>
+
+    <div id="puzzle-cabinet-overlay" class="puzzle-overlay">
+        <div class="puzzle-content">
+            <span class="puzzle-close">&times;</span>
+            <div id="cabinet-puzzle-area">
+                <div id="fragment-pool"></div>
+                <div id="purpose-drop-zones"></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="puzzle-chest-overlay" class="puzzle-overlay">
+        <div class="puzzle-content">
+            <span class="puzzle-close">&times;</span>
+            <div id="combo-lock-container">
+                <input type="number" id="dial1" class="combo-dial-input" min="0" max="9" maxlength="1">
+                <input type="number" id="dial2" class="combo-dial-input" min="0" max="9" maxlength="1">
+                <input type="number" id="dial3" class="combo-dial-input" min="0" max="9" maxlength="1">
+                <br>
+                <button id="combo-submit-btn">Unlock</button>
+            </div>
+        </div>
+    </div>
+    
+    <div id="completion-overlay" class="puzzle-overlay">
+        <div class="puzzle-content">
+            <h2>Congratulations!</h2>
+            <p>You have deciphered the Founder's secrets and returned!</p>
+            <p>Your unique completion code:</p>
+            <div id="completion-code"></div>
+            <p style="margin-top: 20px;">*Screenshot this code for your instructor.*</p>
+        </div>
+    </div>
+
+    <div id="message-overlay" class="puzzle-overlay">
+        <div class="puzzle-content" style="max-width: 400px; background: var(--paper-color);">
+            <h3 id="message-title"></h3>
+            <p id="message-text"></p>
+            <button id="message-ok-btn">OK</button>
+        </div>
+    </div>
+</div>
